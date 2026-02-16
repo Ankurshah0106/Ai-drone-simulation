@@ -1,0 +1,21 @@
+env:
+  map_size: 10.0
+  dt: 0.1
+  max_steps: 300
+  max_speed: 2.0
+  goal_radius: 0.35
+  obstacle_count: 8
+  obstacle_radius_min: 0.25
+  obstacle_radius_max: 0.6
+
+train:
+  total_timesteps: 150000
+  learning_rate: 0.0003
+  gamma: 0.99
+  n_steps: 1024
+  batch_size: 256
+  seed: 42
+
+paths:
+  model_dir: models
+  model_name: ppo_drone_nav

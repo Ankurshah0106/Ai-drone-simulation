@@ -1,0 +1,26 @@
+policy_controller:
+  ros__parameters:
+    model_path: ""
+    max_linear_speed: 2.0
+    max_yaw_rate: 1.0
+    goal_tolerance: 0.6
+    goal_x: 8.0
+    goal_y: 8.0
+
+mission_manager:
+  ros__parameters:
+    loop_waypoints: false
+    waypoints:
+      - [2.0, 2.0, 2.0]
+      - [8.0, 2.0, 2.0]
+      - [8.0, 8.0, 2.0]
+      - [2.0, 8.0, 2.0]
+
+airsim_bridge:
+  ros__parameters:
+    host_ip: "127.0.0.1"
+    vehicle_name: ""
+    frame_id: "map"
+    publish_rate_hz: 20.0
+    command_scale_xy: 2.0
+    command_scale_z: 1.0
